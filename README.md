@@ -4,7 +4,21 @@ Free, self-hosted comments for [Astro](https://astro.build) sites on Cloudflare 
 
 Your readers type a name and a comment. They don't need a GitHub account, a social login or a captcha, and nothing tracks them. You own the data. On Cloudflare's free plan it costs nothing.
 
-It runs live on [tanvirfaisal.me](https://tanvirfaisal.me/blog/astro-blog-comments-cloudflare-d1/), and that post explains why I built it and what I learned.
+**[See it working on a real blog →](https://tanvirfaisal.me/blog/astro-blog-comments-cloudflare-d1/#comments-title)** Scroll to the comments under the post, and leave one if you like. The post also explains why I built it and how each piece works.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img src="docs/screenshot-light.png" alt="The comment section: threaded comments with an Author badge on replies, and a form asking for a name, an optional email and a comment." width="672">
+</picture>
+
+<sub>The demo post with sample comments. It follows your site's light or dark theme.</sub>
+
+<details>
+<summary>The admin page</summary>
+
+<img src="docs/screenshot-admin.png" alt="The admin page with Waiting and Published tabs, and Reply, Edit and Delete on every comment." width="672">
+
+</details>
 
 ## What you get
 
